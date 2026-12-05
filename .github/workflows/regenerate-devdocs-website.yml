@@ -43,9 +43,9 @@ jobs:
 
       - name: Build static site with docmd
         working-directory: doc/devdocs-website
-        # docmd is pinned in package.json; dependencies are installed fresh each run.
+        # Install exactly what package-lock.json records, so docmd's own @docmd/* dependencies cannot drift.
         run: |
-          npm install
+          npm ci
           npm run build
 
       - name: Upload Pages artifact

@@ -25,6 +25,7 @@ files in this folder are maintained by hand and are safe to edit:
 
 - `docmd.config.json` &mdash; docmd configuration (title, source, output, plugins)
 - `package.json` &mdash; pins the docmd version used to build the site
+- `package-lock.json` &mdash; locks every transitive dependency; regenerate it with `npm install` after changing `package.json`
 - `docmd-plugins/` &mdash; local build-time docmd plugins
 
 > [!TIP]
